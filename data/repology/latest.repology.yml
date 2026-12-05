@@ -80,6 +80,17 @@
     - isabel@isabelroses.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: wiper
+  visiblename: wiper
+  version: 0.2.1
+  origversion: null
+  status: newest
+  summary: Disk analyser and cleanup tool
+  maintainers:
+    - isabel@isabelroses.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: wiper
   visiblename: wiper
